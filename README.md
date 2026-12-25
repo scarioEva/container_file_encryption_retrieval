@@ -2,7 +2,7 @@
 
 A scalable file storage system that splits files into chunks, encrypts each chunk with AES, and distributes the encrypted chunks across Docker containers, then retrieves, decrypts and reassembles them on demand.
 
-Built as coursework for **SOFT40051, Advanced Software Engineering (2023/24)** at Nottingham Trent University by Akhil Ashokan.
+Built as coursework for **Advanced Software Engineering (2023/24)** at Nottingham Trent University by Akhil Ashokan.
 
 ## How it works
 
@@ -70,7 +70,7 @@ mvn clean javafx:run
 
 ## Coursework note
 
-This project was developed for the Advanced Software Engineering module (SOFT40051) at Nottingham Trent University, targeting the Distinction criteria: files split into chunks, each chunk encrypted, and each container storing an encrypted chunk.
+This project was developed for the Advanced Software Engineering module at Nottingham Trent University, targeting the Distinction criteria: files split into chunks, each chunk encrypted, and each container storing an encrypted chunk.
 
 ## Copyright and Licence
 
