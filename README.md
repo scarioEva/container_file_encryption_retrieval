@@ -71,3 +71,9 @@ mvn clean javafx:run
 ## Coursework note
 
 This project was developed for the Advanced Software Engineering module (SOFT40051) at Nottingham Trent University, targeting the Distinction criteria: files split into chunks, each chunk encrypted, and each container storing an encrypted chunk.
+
+## Copyright and Licence
+
+Copyright (c) 2024 Akhil Ashokan. All rights reserved. Shared for
+portfolio viewing only. No copying, reuse, redistribution, or submission
+as coursework without written permission. See the [LICENSE](LICENSE) file.
